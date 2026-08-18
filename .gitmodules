@@ -1,0 +1,3 @@
+[submodule "one-message"]
+	path = one-message
+	url = https://gitee.com/cxjiuxiaoxiaotiancai/one-message.git

@@ -1,0 +1,32 @@
+{
+    "files.associations": {
+        "ctl_packet.h": "c",
+        "ctl_proto.h": "c",
+        "unistd.h": "c",
+        "limits": "c",
+        "type_traits": "c",
+        "fcntl.h": "c",
+        "stdio.h": "c",
+        "stdint.h": "c",
+        "luck_argee.h": "c",
+        "inet.h": "c",
+        "stdlib.h": "c",
+        "compare": "c",
+        "new": "c",
+        "string.h": "c",
+        "om.h": "c",
+        "om_msg.h": "c",
+        "ctl_msg.h": "c",
+        "om_def.h": "c",
+        "ctl_msg_types.h": "c",
+        "cstddef": "c",
+        "string": "c",
+        "optional": "c",
+        "memory": "c",
+        "om_fmt.h": "c",
+        "select.h": "c",
+        "om_core.h": "c",
+        "typeinfo": "c",
+        "om_color.h": "c"
+    }
+}

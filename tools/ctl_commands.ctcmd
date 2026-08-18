@@ -1,0 +1,11 @@
+# Format:
+# <NAME> <VALUE> [DESCRIPTION...]
+# Example:
+# CMDSTOP 0x06 stop motor
+
+CMDLF    0x01    left forward
+CMDRG    0x02    right
+CMDFT    0x03    front
+CMDBA    0x04    back
+CMDHEART 0x05    heartbeat
+
